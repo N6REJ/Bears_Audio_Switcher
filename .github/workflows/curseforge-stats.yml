@@ -2,8 +2,8 @@ name: curseforge-stats
 
 on:
   schedule:
-    # ~10pm central usa
-    - cron: "0 4 * * *"
+    # ~12pm central usa
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 concurrency:
