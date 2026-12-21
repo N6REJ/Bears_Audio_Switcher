@@ -3,30 +3,30 @@
   "owner": "N6REJ",
   "repo": "Bears_Audio_Switcher",
   "visibility": "public",
-  "generatedAt": "2026-12-19T09:51:20.837Z",
+  "generatedAt": "2026-12-21T03:45:50.527Z",
   "stats": {
     "total": 6404,
-    "day": 4,
-    "week": 13,
+    "day": 0,
+    "week": 0,
     "month": 61,
     "year": 383
   },
   "partial": {
-    "day": false,
+    "day": true,
     "week": false,
     "month": false,
     "year": true
   },
   "periods": {
     "day": {
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "label": "2026-12-19"
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "label": "2026-12-21"
     },
     "week": {
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "label": "2026-W51"
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "label": "2026-W52"
     },
     "month": {
       "start": "2026-12-01",
@@ -41,9 +41,9 @@
   },
   "snapshots": {
     "windowDays": 365,
-    "count": 59,
+    "count": 60,
     "firstDate": "2026-10-20",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-21",
     "series": {
       "2026-10-20": 6021,
       "2026-10-21": 6021,
@@ -103,7 +103,8 @@
       "2026-12-16": 6400,
       "2026-12-17": 6400,
       "2026-12-18": 6400,
-      "2026-12-19": 6404
+      "2026-12-19": 6404,
+      "2026-12-21": 6404
     }
   },
   "profile": {
