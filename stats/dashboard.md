@@ -40,11 +40,11 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 6,441 |
-| Day | 37 |
-| Week | 37 |
-| Month | 98 |
-| Year | 420 (partial) |
+| Total | 6,443 |
+| Day | 2 |
+| Week | 39 |
+| Month | 100 |
+| Year | 422 (partial) |
 
 | Field | Value |
 |---|---|
@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2026-W52`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 64 |
+| Snapshots | 65 |
 | Partial | year |
-| Generated at | `2026-12-25T04:25:26.225Z` |
+| Generated at | `2026-12-26T04:23:20.068Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears_Audio_Switcher/main/stats/downloads.json)
 
