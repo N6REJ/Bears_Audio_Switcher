@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2026-W53`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 69 |
+| Snapshots | 70 |
 | Partial | year |
-| Generated at | `2026-12-30T04:45:24.377Z` |
+| Generated at | `2026-12-31T04:50:36.817Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears_Audio_Switcher/main/stats/downloads.json)
 
