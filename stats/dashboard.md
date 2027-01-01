@@ -40,22 +40,22 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 6,448 |
-| Day | 0 |
-| Week | 1 |
-| Month | 105 |
-| Year | 427 (partial) |
+| Total | 6,516 |
+| Day | 68 |
+| Week | 69 |
+| Month | 0 |
+| Year | 0 |
 
 | Field | Value |
 |---|---|
 | Repository | `N6REJ/Bears_Audio_Switcher` |
 | CurseForge mod id | `631148` |
 | Update mode | daily |
-| Period | week `2026-W53`, month `Dec 2026`, year `2026` |
+| Period | week `2027-W53`, month `Jan 2027`, year `2027` |
 | Window | 365 days |
-| Snapshots | 70 |
-| Partial | year |
-| Generated at | `2026-12-31T04:50:36.817Z` |
+| Snapshots | 71 |
+| Partial | none |
+| Generated at | `2027-01-01T05:08:00.087Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears_Audio_Switcher/main/stats/downloads.json)
 
